@@ -1,0 +1,17 @@
+{
+ "name": "Cubo Turbo 3D",
+ "short_name": "Cubo Turbo",
+ "lang": "pt-BR",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "background_color": "#123a8c",
+ "theme_color": "#05060f",
+ "icons": [
+  {
+   "src": "icone.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
